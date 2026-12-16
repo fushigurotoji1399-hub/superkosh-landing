@@ -98,3 +98,8 @@ Rótulos usados:
 - Deploy no GitHub e na Vercel.
 - Sem dependências externas de JavaScript.
 - Fontes carregadas do Google Fonts com fallback para fontes do sistema.
+
+## Publicação
+
+- GitHub: `https://github.com/fushigurotoji1399-hub/superkosh-landing`
+- Vercel: `https://superkosh-landing.vercel.app/`

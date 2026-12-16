@@ -2,6 +2,11 @@
 
 Landing page estática de anúncio da Superkosh, com copy em português-br e CTAs que abrem o login da plataforma.
 
+## Publicação
+
+- GitHub: `https://github.com/fushigurotoji1399-hub/superkosh-landing`
+- Vercel: `https://superkosh-landing.vercel.app/`
+
 ## URL de destino dos CTAs
 
 `https://antecipa.superkosh.site/identity/account/login?ReturnUrl=%2FAutenticacao%2FHome`
